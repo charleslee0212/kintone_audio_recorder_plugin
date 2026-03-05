@@ -1,0 +1,33 @@
+{
+  "$schema": "https://raw.githubusercontent.com/kintone/js-sdk/%40kintone/plugin-manifest-validator%4010.2.0/packages/plugin-manifest-validator/manifest-schema.json",
+  "manifest_version": 1,
+  "version": 1,
+  "type": "APP",
+  "desktop": {
+    "js": [
+      "dist/desktop_bundle.js"
+    ]
+  },
+  "icon": "image/icon.png",
+  "config": {
+    "html": "html/config.html",
+    "js": [
+      "dist/config_bundle.js"
+    ],
+    "required_params": [
+      "attachment_field",
+      "button_el"
+    ]
+  },
+  "name": {
+    "en": "Audio Recorder Plugin"
+  },
+  "description": {
+    "en": "Kintone plugin that allows user to record audio via device."
+  },
+  "mobile": {
+    "js": [
+      "dist/mobile_bundle.js"
+    ]
+  }
+}
